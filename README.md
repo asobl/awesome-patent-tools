@@ -94,6 +94,7 @@ A new category emerging in 2025-2026. Model Context Protocol (MCP) servers make 
 - [uspto-cli](https://github.com/smcronin/uspto-cli) - Agent-ready CLI for USPTO. Designed to be called by AI agents as a tool.
 - [epo-cli](https://github.com/smcronin/epo-cli) - Agent-ready CLI for EPO. Same pattern as uspto-cli.
 - [uspto-crawler-mcp](https://github.com/YobieBen/uspto-crawler-mcp) - USPTO Patent and Trademark Web Crawler with Crawl4AI and MCP integration.
+- [IPtorch](https://iptorch.com/free-patent-search-connector) - Free public remote MCP server (`https://iptorch.com/mcp/open`, Streamable HTTP, no auth required) for mechanical patent prior-art search across 6.2M US utility grants (1976+) and EP publications (Dec 1978+, A1/A2/B1/B2) with verbatim quoted passages and claim-chart links. Also published on [npm](https://www.npmjs.com/package/iptorch-mcp) and [PyPI](https://pypi.org/project/iptorch-mcp/).
 
 ## Visualization
 
